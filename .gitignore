@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.pt
+data/
+*.docx
+*.pptx
+.DS_Store
+Thumbs.db
